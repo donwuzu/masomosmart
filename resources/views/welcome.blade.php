@@ -14,7 +14,7 @@
                 <h1 id="hero-title">Better learning.<br><span>Anywhere.</span></h1>
                 <p>Personalised online education that helps learners understand more, build confidence and develop skills for the future.</p>
                 <div class="hero-actions">
-                    <a class="button button-gold" href="{{ route('register') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
+                    <a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a>
                     <a class="button button-outline" href="#learning-options">Find Your Learning Option <span aria-hidden="true">↓</span></a>
                 </div>
                 <div class="hero-proof"><div class="proof-avatars" aria-hidden="true"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt=""><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt=""><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=80&q=80" alt=""></div><span><strong>Learners around the world</strong><br>learning with confidence</span></div>
@@ -98,7 +98,7 @@
 
         <section class="container final-cta" id="trial">
             <div class="cta-photo" role="img" aria-label="A learner ready for an online lesson"></div>
-            <div class="cta-copy"><span class="eyebrow eyebrow-light">Your next chapter starts here</span><h2>Ready to start your learning journey?</h2><p>Join 500+ learners worldwide discovering what’s possible.</p><a class="button button-gold" href="{{ route('register') }}">Book a Free Trial <span aria-hidden="true">→</span></a></div>
+            <div class="cta-copy"><span class="eyebrow eyebrow-light">Your next chapter starts here</span><h2>Ready to start your learning journey?</h2><p>Join 500+ learners worldwide discovering what’s possible.</p><a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a></div>
             <span class="cta-spark" aria-hidden="true">✳</span>
         </section>
     </main>

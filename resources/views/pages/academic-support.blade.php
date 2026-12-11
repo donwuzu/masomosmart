@@ -37,11 +37,11 @@
                 <div class="learning-mode-grid">
                     <article class="learning-mode-card">
                         <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=640&q=85" alt="A tutor working one to one with a learner">
-                        <div class="learning-mode-copy"><h3>1:1 Tutoring</h3><ul><li>Personalised attention</li><li>Flexible schedule</li><li>Faster progress</li></ul><a class="text-link" href="{{ route('register') }}">Learn more <span aria-hidden="true">→</span></a></div>
+                        <div class="learning-mode-copy"><h3>1:1 Tutoring</h3><ul><li>Personalised attention</li><li>Flexible schedule</li><li>Faster progress</li></ul><a class="text-link" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">→</span></a></div>
                     </article>
                     <article class="learning-mode-card">
                         <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=640&q=85" alt="Learners studying together in a small group">
-                        <div class="learning-mode-copy"><h3>Small Group Classes</h3><ul><li>Learn with peers</li><li>Interactive sessions</li><li>More affordable</li></ul><a class="text-link" href="{{ route('register') }}">Learn more <span aria-hidden="true">→</span></a></div>
+                        <div class="learning-mode-copy"><h3>Small Group Classes</h3><ul><li>Learn with peers</li><li>Interactive sessions</li><li>More affordable</li></ul><a class="text-link" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">→</span></a></div>
                     </article>
                 </div>
             </div>
@@ -62,7 +62,7 @@
 
         <section class="academic-cta container">
             <div><span class="eyebrow eyebrow-light">Find the right support</span><h2>Let’s make learning feel possible.</h2><p>Tell us about your goals and we’ll help you find the right tutor.</p></div>
-            <a class="button button-gold" href="{{ route('register') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
+            <a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a>
         </section>
     </main>
 
