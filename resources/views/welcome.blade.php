@@ -71,19 +71,6 @@
             </div>
         </section>
 
-        <section class="section container" id="tutors" aria-labelledby="tutors-title">
-            <div class="section-heading">
-                <div><span class="eyebrow">Meet your learning partners</span><h2 id="tutors-title">Meet some of our tutors</h2><p>Friendly experts, ready to help you move forward.</p></div>
-                <a class="text-link heading-link" href="{{ route('tutors') }}">View all tutors <span aria-hidden="true">→</span></a>
-            </div>
-            <div class="tutor-grid">
-                <article class="tutor-card"><img class="tutor-photo" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=480&q=85" alt="Sarah Mwangi, Mathematics tutor"><div class="tutor-details"><h3>Sarah Mwangi</h3><p>Mathematics</p><span class="rating"><span aria-hidden="true">★</span> 5.0 <small>(120+ lessons)</small></span><small class="tutor-location">Kenya / UK</small></div></article>
-                <article class="tutor-card"><img class="tutor-photo" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=480&q=85" alt="Daniel Okello, Physics and Chemistry tutor"><div class="tutor-details"><h3>Daniel Okello</h3><p>Physics &amp; Chemistry</p><span class="rating"><span aria-hidden="true">★</span> 5.0 <small>(90+ lessons)</small></span><small class="tutor-location">South Africa</small></div></article>
-                <article class="tutor-card"><img class="tutor-photo" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=480&q=85" alt="Aisha Njoki, English and ESL tutor"><div class="tutor-details"><h3>Aisha Njoki</h3><p>English &amp; ESL</p><span class="rating"><span aria-hidden="true">★</span> 5.0 <small>(80+ lessons)</small></span><small class="tutor-location">Kenya</small></div></article>
-                <article class="tutor-card"><img class="tutor-photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=480&q=85" alt="David Kimani, Computer Science tutor"><div class="tutor-details"><h3>David Kimani</h3><p>Computer Science</p><span class="rating"><span aria-hidden="true">★</span> 5.0 <small>(90+ lessons)</small></span><small class="tutor-location">Kenya</small></div></article>
-            </div>
-        </section>
-
         <section class="section how-section" aria-labelledby="how-title">
             <div class="container">
                 <div class="section-heading"><div><span class="eyebrow">Simple from the start</span><h2 id="how-title">How it works</h2></div></div>

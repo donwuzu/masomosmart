@@ -69,8 +69,10 @@
                     @endforeach
                 </div>
             </div>
-            <img class="skills-audience-image" src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1000&q=85" alt="Young people learning together" loading="lazy">
+            <img class="skills-audience-image" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85" alt="Children learning together in a classroom with their teacher" loading="lazy">
         </section>
+
+        @include('partials.learner-progress')
 
         <section class="skills-how-section" aria-labelledby="skills-how-title">
             <div class="container">

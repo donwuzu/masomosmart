@@ -159,29 +159,7 @@ Route::view('/french', 'pages.language', [
     ],
 ])->name('french');
 
-Route::view('/about', 'pages.public', [
-    'eyebrow' => 'About Masomo',
-    'title' => 'Better learning, built around people.',
-    'description' => 'Masomo Smart Online School helps learners find clear guidance, supportive tutors and learning that fits their goals.',
-    'tagline' => 'Make space for curiosity, steady practice and progress.',
-    'imageClass' => 'about',
-    'sectionEyebrow' => 'How we think about learning',
-    'sectionTitle' => 'Good support starts by listening',
-    'sectionDescription' => 'Every learner brings different goals, questions and ways of learning. We begin there.',
-    'features' => [
-        ['title' => 'Start with the learner', 'body' => 'Understand what the learner wants to achieve and where support can help.'],
-        ['title' => 'Make learning personal', 'body' => 'Choose subjects, pace and lesson formats that fit the learner’s needs.'],
-        ['title' => 'Build confidence through practice', 'body' => 'Create room to ask questions, try new ideas and learn from mistakes.'],
-        ['title' => 'Keep the next step clear', 'body' => 'Use practical goals to make progress easier to recognise and discuss.'],
-    ],
-    'steps' => [
-        ['title' => 'Listen', 'body' => 'We start with your goals, schedule and questions.'],
-        ['title' => 'Plan', 'body' => 'We help you choose a suitable subject, tutor and lesson format.'],
-        ['title' => 'Learn', 'body' => 'You build knowledge through guided, regular practice.'],
-    ],
-    'ctaTitle' => 'Find a learning path that fits.',
-    'ctaDescription' => 'Explore our programmes and choose the support that suits your goals.',
-])->name('about');
+Route::view('/about', 'pages.about')->name('about');
 
 Route::view('/tutors', 'pages.public', [
     'eyebrow' => 'Learn with a great match',

@@ -257,6 +257,11 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .academic-tutor-card p { margin: 0 0 8px; color: #6b7f8f; font-size: 11px; }
 .academic-tutor-card span { color: #e5a328; font-size: 11px; letter-spacing: .06em; }
 .academic-tutor-card span small { display: block; margin-top: 5px; color: #6e8291; font-size: 10px; letter-spacing: 0; }
+.academic-tutor-bio { margin-top: 9px; border-top: 1px solid #edf1f3; padding-top: 8px; }
+.academic-tutor-bio summary { color: #1d668a; cursor: pointer; font-size: 10px; font-weight: 750; }
+.academic-tutor-bio summary:hover { color: #d18a12; }
+.academic-tutor-bio > p, .academic-tutor-bio-copy p { margin: 8px 0 0; color: #607789; font-size: 10px; line-height: 1.6; }
+.academic-tutor-bio-copy p + p { margin-top: 9px; }
 .academic-cta { display: flex; align-items: center; justify-content: space-between; gap: 25px; margin-top: 47px; margin-bottom: 55px; padding: 29px 35px; border-radius: 17px; color: #fff; background: var(--masomo-navy); }
 .academic-cta h2 { margin: 7px 0; color: #fff; font-size: 25px; font-weight: 750; letter-spacing: -.035em; }
 .academic-cta p { margin: 0; color: #d0e0e9; font-size: 12px; }
@@ -513,7 +518,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .skills-hero-copy { position: relative; z-index: 2; padding: 42px 20px 42px 42px; }
 .skills-hero h1 { max-width: 520px; margin: 13px 0 14px; color: var(--masomo-navy); font-size: clamp(39px,4.3vw,55px); font-weight: 780; letter-spacing: -.055em; line-height: 1.04; }
 .skills-hero-copy > p { max-width: 510px; margin: 0 0 20px; color: #627789; font-size: 14px; line-height: 1.7; }
-.skills-hero-image { align-self: stretch; min-height: 390px; background: #d5e3e8 url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=85') center 30% / cover no-repeat; clip-path: ellipse(100% 105% at 100% 50%); }
+.skills-hero-image { align-self: stretch; min-height: 390px; background: #d5e3e8 url('https://images.unsplash.com/photo-1531123897727-00dcc994a43e?auto=format&fit=crop&w=1000&q=85') center 30% / cover no-repeat; clip-path: ellipse(100% 105% at 100% 50%); }
 .skills-programmes { padding-block: 39px 32px; scroll-margin-top: 94px; }
 .skills-programmes .section-heading { margin-bottom: 17px; }
 .skills-programmes .section-heading h2, .skills-audience h2, .skills-how-section .section-heading h2, .skills-benefits .section-heading h2 { margin: 0; color: var(--masomo-navy); font-size: clamp(24px,2.8vw,30px); font-weight: 760; letter-spacing: -.04em; }
@@ -802,4 +807,42 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 
 @media (max-width: 640px) {
     .footer-contact { align-items: flex-start; flex-direction: column; gap: 9px; padding-block: 15px; }
+}
+
+
+/* Academic language links and the shared learner-progress panel */
+.academic-languages { padding-top: 22px; padding-bottom: 0; }
+.academic-page .language-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.language-card { min-height: 184px; color: inherit; text-decoration: none; }
+.language-card:focus-visible { outline: 3px solid #e7a52d; outline-offset: 3px; }
+.language-card .subject-icon { transition: transform .18s ease; }
+.language-card:hover .subject-icon { transform: translateY(-2px); }
+
+.learner-progress-section { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 39px; margin-bottom: 50px; }
+.learner-progress-card { min-width: 0; padding: 27px 29px; border: 1px solid #e5edf1; border-radius: 17px; background: #f7fafb; }
+.learner-progress-card h2 { margin: 8px 0 9px; color: var(--masomo-navy); font-size: clamp(22px,2.4vw,29px); font-weight: 750; letter-spacing: -.04em; line-height: 1.15; }
+.learner-progress-card > p { max-width: 480px; margin: 0; color: #607789; font-size: 12px; line-height: 1.7; }
+.learner-progress-list { display: grid; gap: 10px; margin: 19px 0 0; padding: 0; list-style: none; }
+.learner-progress-list li { display: flex; align-items: flex-start; gap: 9px; color: #405c71; font-size: 11px; line-height: 1.5; }
+.learner-progress-list li > span { display: grid; flex: 0 0 19px; width: 19px; height: 19px; place-items: center; border-radius: 50%; color: #26735e; background: #e1f3ea; font-size: 11px; font-weight: 800; }
+.learner-progress-card--results { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; border-color: #123653; color: #fff; background: linear-gradient(135deg,#123653,#1b5277); }
+.learner-progress-card--results h2 { color: #fff; }
+.learner-progress-card--results > p { color: #d5e4ed; }
+.learner-progress-card--results .eyebrow-light { margin-top: 13px; }
+.learner-progress-icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; color: #ffcc59; background: rgba(255,255,255,.12); }
+.learner-progress-icon svg { width: 23px; height: 23px; }
+.learner-progress-note { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; color: #ffdb8d; font-size: 10px; font-weight: 700; }
+.learner-progress-note > span { color: #a8c4d5; }
+
+@media (max-width: 960px) {
+    .academic-page .language-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .learner-progress-card { padding: 24px 22px; }
+}
+
+@media (max-width: 640px) {
+    .academic-page .language-grid { grid-template-columns: 1fr; }
+    .language-card { min-height: 156px; }
+    .learner-progress-section { grid-template-columns: 1fr; gap: 11px; margin-top: 29px; margin-bottom: 38px; }
+    .learner-progress-card { padding: 22px 19px; border-radius: 14px; }
+    .learner-progress-card h2 { font-size: 23px; }
 }
