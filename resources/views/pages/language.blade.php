@@ -13,7 +13,7 @@
                 <span class="eyebrow eyebrow-light">{{ $language['eyebrow'] }}</span>
                 <h1 id="language-title">{{ $language['title'] }}</h1>
                 <p>{{ $language['description'] }}</p>
-                <a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
                 <p class="language-level-note">Lessons shaped around your level, interests and goals.</p>
             </div>
             <div class="language-hero-photo" role="img" aria-label="A learner practising a new language online"></div>
@@ -33,6 +33,30 @@
                 <p class="language-phrase-note">{{ $language['phrase']['note'] }}</p>
             </aside>
         </section>
+
+        @if (!empty($language['levels']))
+            <section class="language-levels-section container" aria-labelledby="language-levels-title">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">A clear path to progress</span>
+                        <h2 id="language-levels-title">Six proficiency levels, from A1 to C2</h2>
+                        <p>Build your skills step by step through the internationally recognised CEFR levels.</p>
+                    </div>
+                </div>
+                <div class="language-level-grid">
+                    @foreach ($language['levels'] as $level)
+                        <article class="language-level-card">
+                            <div class="language-level-card-top">
+                                <span class="language-level-code">{{ $level['code'] }}</span>
+                                <span class="language-level-band">{{ $level['band'] }}</span>
+                            </div>
+                            <h3>{{ $level['name'] }}</h3>
+                            <p>{{ $level['description'] }}</p>
+                        </article>
+                    @endforeach
+                </div>
+            </section>
+        @endif
 
         <section class="language-skills-section" aria-labelledby="language-skills-title">
             <div class="container">
@@ -81,7 +105,7 @@
                 <h2 id="language-cta-title">{{ $language['ctaTitle'] }}</h2>
                 <p>{{ $language['ctaDescription'] }}</p>
             </div>
-            <a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a>
+            <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
         </section>
     </main>
 

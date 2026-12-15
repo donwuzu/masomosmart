@@ -18,6 +18,54 @@ class PublicPagesTest extends TestCase
             ->assertSee(route('french'));
     }
 
+    public function test_homepage_uses_the_swahili_course_image_and_three_step_learning_flow(): void
+    {
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee(asset('images/courses/swahili.jpeg'))
+            ->assertSee('alt="Learners learning Swahili online"', false)
+            ->assertSee('Swipe to change')
+            ->assertSee('Create your schedule')
+            ->assertSee('flexible timetable around your availability')
+            ->assertSee('arrange a free trial session')
+            ->assertSee('Join a live online one-to-one class')
+            ->assertSee('or a group session')
+            ->assertDontSee('Find a good match')
+            ->assertDontSee('Book a trial')
+            ->assertDontSee('hero-carousel-controls', false)
+            ->assertDontSee('data-carousel-previous', false)
+            ->assertDontSee('data-carousel-next', false)
+            ->assertDontSee('data-carousel-pause', false);
+    }
+
+    public function test_swahili_testimonials_are_on_the_homepage_above_the_footer_only(): void
+    {
+        $homeResponse = $this->get(route('home'));
+
+        $homeResponse->assertOk()
+            ->assertSee('Real stories. Real progress.')
+            ->assertSee('What our learners say.')
+            ->assertSee('white934')
+            ->assertSee('United States')
+            ->assertSee('My lesson with Masomo was incredible.')
+            ->assertSee('sharonmburu')
+            ->assertSee('Great Swahili tutor, starts off with simple concepts');
+
+        $homeContent = $homeResponse->getContent();
+        $storiesPosition = strpos($homeContent, 'Real stories. Real progress.');
+        $footerPosition = strpos($homeContent, '<footer');
+
+        $this->assertNotFalse($storiesPosition);
+        $this->assertNotFalse($footerPosition);
+        $this->assertLessThan($footerPosition, $storiesPosition);
+
+        $this->get(route('swahili'))
+            ->assertOk()
+            ->assertDontSee('Real stories. Real progress.')
+            ->assertDontSee('white934')
+            ->assertDontSee('sharonmburu');
+    }
+
     public function test_each_language_has_its_own_course_page(): void
     {
         $pages = [
@@ -30,6 +78,20 @@ class PublicPagesTest extends TestCase
             $this->get(route($routeName))
                 ->assertOk()
                 ->assertSee($phrase);
+        }
+
+        foreach (['german', 'french'] as $routeName) {
+            $response = $this->get(route($routeName));
+
+            $response->assertOk()
+                ->assertSee('Six proficiency levels, from A1 to C2')
+                ->assertSee('Basic user')
+                ->assertSee('Independent user')
+                ->assertSee('Proficient user');
+
+            foreach (['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as $level) {
+                $response->assertSee($level);
+            }
         }
     }
 
@@ -61,10 +123,31 @@ class PublicPagesTest extends TestCase
         $aboutResponse = $this->get(route('about'));
 
         $aboutResponse->assertOk()
-            ->assertSee('Good support starts by listening')
+            ->assertSee('Our Motto')
+            ->assertSee('We teach, you learn, the world benefits!')
+            ->assertSee('Our Mission')
+            ->assertSee('learning experiences beyond physical school spaces')
+            ->assertSee('active learning experiences')
+            ->assertSee('About Us')
+            ->assertSee('private online school')
+            ->assertSee('after-school and holiday online tuition')
+            ->assertSee('one-to-one lessons with a teacher')
+            ->assertSee('We offer')
+            ->assertSee('Flexibility')
+            ->assertSee('Lessons can also be completed offline')
+            ->assertSee('Year-round Enrollment')
+            ->assertSee('Holistic Learning')
+            ->assertSee('Special Education')
+            ->assertSee('Career Counselling')
+            ->assertSee('transition into the job market')
+            ->assertSee('Our story, in motion')
+            ->assertSee('id="about-video-title"', false)
+            ->assertSee('title="About Masomo Smart Online School video"', false)
+            ->assertSee(asset('videos/about.mp4'))
+            ->assertDontSee('A personal start')
             ->assertSee('How to get started')
-            ->assertSee('Meet some of our tutors')
-            ->assertSee('id="tutors"', false);
+            ->assertSee('Meet Our Academic Tutors')
+            ->assertSee('id="academic-tutors-title"', false);
 
         foreach (['ann', 'jean', 'carol', 'olga'] as $tutor) {
             $aboutResponse->assertSee(asset("images/tutors/{$tutor}.jpeg"));
@@ -82,16 +165,50 @@ class PublicPagesTest extends TestCase
             ->assertSee('Communication')
             ->assertSee('Entrepreneurship')
             ->assertSee('Digital & AI Skills')
+            ->assertSee('Strategic Planning')
+            ->assertSee('Set clear goals, evaluate options and turn ideas into practical next steps.')
+            ->assertSee('Employability Skills')
+            ->assertSee('Strengthen communication, teamwork and problem-solving skills for the workplace.')
+            ->assertSee('Emotional Intelligence')
+            ->assertSee('Build self-awareness, empathy and positive ways to respond to emotions.')
             ->assertSee('Who is it for?')
             ->assertSee('Young Learners')
             ->assertSee('6–10')
+            ->assertSee('Professionals')
+            ->assertSee('Career growth and development')
+            ->assertSee('Career and Professional Support')
+            ->assertSee('Career Pathways')
+            ->assertSee('Career assessment tests')
+            ->assertSee('Industry research guidance')
+            ->assertSee('Future job market trends')
+            ->assertSee('Mentorship programs')
+            ->assertSee('Application Support')
+            ->assertSee('College application assistance')
+            ->assertSee('Resume and CV writing')
+            ->assertSee('Interview preparation')
+            ->assertSee('Portfolio development')
+            ->assertSee('Job Transition')
+            ->assertSee('Job search strategies')
+            ->assertSee('Networking techniques')
+            ->assertSee('Professional branding')
+            ->assertSee('Internship opportunities')
+            ->assertSee('Success Planning')
+            ->assertSee('Goal setting workshops')
+            ->assertSee('Long-term career planning')
+            ->assertSee('Skill gap analysis')
+            ->assertSee('Continuous learning strategies')
+            ->assertSee('Discuss professional support')
             ->assertSee('Start your learning')
             ->assertSee('Practise & apply')
             ->assertSee('Why Skills Matter')
             ->assertSee('Financial independence')
-            ->assertSee('Invest in their future.')
+            ->assertSee('Invest in your next step.')
             ->assertSee('Explore All Skill Programmes')
             ->assertSee('skills-programme-icon', false);
+
+        foreach (['financial', 'communication', 'entrepreneurship', 'leadership', 'digital', 'public_speaking', 'strategic', 'employability'] as $image) {
+            $response->assertSee(asset("images/skills/{$image}.jpeg"));
+        }
     }
 
     public function test_academic_and_skills_pages_include_language_links_and_learner_progress_section(): void
@@ -248,7 +365,9 @@ class PublicPagesTest extends TestCase
             ->assertSee('Amina Mwangi')
             ->assertSee('Why choose Masomo?')
             ->assertSee('Native-speaking tutors')
-            ->assertSee('Real stories. Real progress.')
+            ->assertDontSee('Real stories. Real progress.')
+            ->assertDontSee('white934')
+            ->assertDontSee('sharonmburu')
             ->assertSee('Simple, flexible pricing')
             ->assertSee('$20')
             ->assertSee('$70')
@@ -274,13 +393,14 @@ class PublicPagesTest extends TestCase
         }
     }
 
-    public function test_public_trial_and_enquiry_ctas_use_whatsapp_and_contact_details_are_available(): void
+    public function test_public_trial_ctas_use_email_and_enquiry_ctas_keep_whatsapp(): void
     {
         $pages = ['home', 'academic-support', 'homeschooling', 'skills', 'swahili', 'german', 'french', 'about', 'tutors'];
 
         foreach ($pages as $routeName) {
             $this->get(route($routeName))
                 ->assertOk()
+                ->assertSee('href="'.config('contact.trial_email_url').'"', false)
                 ->assertSee('https://wa.me/254700232184')
                 ->assertSee('info@masomosmartonlineschool.com')
                 ->assertSee('+254 700 232 184')

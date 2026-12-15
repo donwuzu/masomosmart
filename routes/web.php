@@ -2,7 +2,12 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'pages.home')->name('home');
+Route::view('/', 'pages.home', [
+    'testimonials' => [
+        ['quote' => 'My lesson with Masomo was incredible. Having had a career as a teacher in the US, I can definitely tell the teacher is trained and has structure to how she teaches. She is timely for lessons and starts with the fundamentals of the language, which is important. I am really excited about continuing my lessons with her and my journey of learning Swahili. She definitely exceeded my expectations.', 'name' => 'white934', 'location' => 'United States', 'image' => 'https://6b1a7c5ccfb5ff904cf1efc3.imgix.net/sandbox/Sample_User_Icon.png'],
+        ['quote' => 'Great Swahili tutor, starts off with simple concepts to gain confidence in the language. Looking forward to more lessons! Highly recommend.', 'name' => 'sharonmburu', 'location' => 'USA', 'image' => 'https://6b1a7c5ccfb5ff904cf1efc3.imgix.net/sandbox/Sample_User_Icon.png'],
+    ],
+])->name('home');
 
 Route::view('/academic-support', 'pages.academic-support')->name('academic-support');
 
@@ -35,17 +40,21 @@ Route::view('/skills-development', 'pages.skills', [
     'title' => 'Skills for the Real World',
     'description' => 'Give young people the skills they need to thrive in school, university and beyond. Our programmes build confidence, creativity and practical knowledge for a changing world.',
     'features' => [
-        ['icon' => 'finance', 'title' => 'Financial Literacy', 'body' => 'Make smart money decisions for your future.', 'image' => 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=320&q=80'],
-        ['icon' => 'communication', 'title' => 'Communication', 'body' => 'Speak clearly. Listen well. Lead confidently.', 'image' => 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=320&q=80'],
-        ['icon' => 'entrepreneurship', 'title' => 'Entrepreneurship', 'body' => 'Turn ideas into opportunities.', 'image' => 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=320&q=80'],
-        ['icon' => 'leadership', 'title' => 'Leadership', 'body' => 'Build initiative, teamwork and decision-making.', 'image' => 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=320&q=80'],
-        ['icon' => 'digital', 'title' => 'Digital & AI Skills', 'body' => 'Use technology to create new possibilities.', 'image' => 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=320&q=80'],
-        ['icon' => 'speaking', 'title' => 'Public Speaking', 'body' => 'Express your ideas with confidence.', 'image' => 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=320&q=80'],
+        ['icon' => 'finance', 'title' => 'Financial Literacy', 'body' => 'Make smart money decisions for your future.', 'image' => asset('images/skills/financial.jpeg')],
+        ['icon' => 'communication', 'title' => 'Communication', 'body' => 'Speak clearly. Listen well. Lead confidently.', 'image' => asset('images/skills/communication.jpeg')],
+        ['icon' => 'entrepreneurship', 'title' => 'Entrepreneurship', 'body' => 'Turn ideas into opportunities.', 'image' => asset('images/skills/entrepreneurship.jpeg')],
+        ['icon' => 'leadership', 'title' => 'Leadership', 'body' => 'Build initiative, teamwork and decision-making.', 'image' => asset('images/skills/leadership.jpeg')],
+        ['icon' => 'digital', 'title' => 'Digital & AI Skills', 'body' => 'Use technology to create new possibilities.', 'image' => asset('images/skills/digital.jpeg')],
+        ['icon' => 'speaking', 'title' => 'Public Speaking', 'body' => 'Express your ideas with confidence.', 'image' => asset('images/skills/public_speaking.jpeg')],
+        ['icon' => 'leadership', 'title' => 'Strategic Planning', 'body' => 'Set clear goals, evaluate options and turn ideas into practical next steps.', 'image' => asset('images/skills/strategic.jpeg')],
+        ['icon' => 'speaking', 'title' => 'Employability Skills', 'body' => 'Strengthen communication, teamwork and problem-solving skills for the workplace.', 'image' => asset('images/skills/employability.jpeg')],
+        ['icon' => 'communication', 'title' => 'Emotional Intelligence', 'body' => 'Build self-awareness, empathy and positive ways to respond to emotions.', 'image' => asset('images/skills/communication.jpeg')],
     ],
     'audiences' => [
-        ['title' => 'Young Learners', 'age' => '6–10'],
-        ['title' => 'Teens', 'age' => '11–18'],
-        ['title' => 'Young Adults', 'age' => '19+'],
+        ['icon' => 'book', 'title' => 'Young Learners', 'detail' => 'Ages 6–10'],
+        ['icon' => 'spark', 'title' => 'Teens', 'detail' => 'Ages 11–18'],
+        ['icon' => 'graduate', 'title' => 'Young Adults', 'detail' => 'Ages 19+'],
+        ['icon' => 'professional', 'title' => 'Professionals', 'detail' => 'Career growth and development'],
     ],
     'steps' => [
         ['title' => 'Choose a skill', 'body' => 'Explore our programmes and pick your starting point.'],
@@ -59,8 +68,8 @@ Route::view('/skills-development', 'pages.skills', [
         ['icon' => 'mindset', 'title' => 'Entrepreneurial mindset'],
         ['icon' => 'independence', 'title' => 'Financial independence'],
     ],
-    'ctaTitle' => 'Invest in their future.',
-    'ctaDescription' => 'Practical skills. Real opportunities. A brighter tomorrow.',
+    'ctaTitle' => 'Invest in your next step.',
+    'ctaDescription' => 'Build practical skills, explore career options and plan confidently for what comes next.',
 ])->name('skills');
 
 Route::view('/swahili', 'pages.language-course', [
@@ -90,11 +99,6 @@ Route::view('/swahili', 'pages.language-course', [
             ['icon' => 'schedule', 'text' => 'Flexible scheduling'],
             ['icon' => 'progress', 'text' => 'Progress tracking'],
         ],
-        'stories' => [
-            ['quote' => 'My lesson with Masomo was incredible. Having had a career as a teacher in the US. I can definitely tell the teacher is  trained and has structure to how she teaches. She is timely for lessons and starts with the fundamentals of the language, which is important. I am really excited about continuing my lessons with her and my journey of learning Swahili. She definitely exceeded my expectations.', 'name' => 'white934', 'location' => 'United States', 'image' => 'https://6b1a7c5ccfb5ff904cf1efc3.imgix.net/sandbox/Sample_User_Icon.png'],
-            ['quote' => 'United StatesGreat Swahili tutor, starts off with simple concepts to gain confidence in the language. Looking forward to more lessons!!! Highly recommend.', 'name' => 'sharonmburu', 'location' => 'USA', 'image' => 'https://6b1a7c5ccfb5ff904cf1efc3.imgix.net/sandbox/Sample_User_Icon.png'],
-            // ['quote' => 'I use what I learned every day at work. The lessons are practical and easy to fit into my week.', 'name' => 'Thomas L.', 'location' => 'Germany', 'image' => 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=96&q=80'],
-        ],
         'plans' => [
             ['name' => '1 Lesson', 'price' => '$20', 'unit' => '/ lesson', 'featured' => false, 'features' => ['1 live session (50 mins)', 'Personalized plan', 'Access to learning materials']],
             ['name' => '4 Lessons', 'price' => '$70', 'unit' => '/ 4 lessons', 'featured' => true, 'features' => ['4 live sessions (50 mins each)', 'Personalized plan', 'Access to learning materials']],
@@ -121,6 +125,14 @@ Route::view('/german', 'pages.language', [
             ['title' => 'Reading and writing', 'body' => 'Practise messages, short texts and the basics of German spelling.'],
         ],
         'phrase' => ['text' => 'Guten Tag!', 'pronunciation' => 'GOO-ten tahk', 'translation' => 'Good day!', 'note' => 'A polite greeting for many everyday situations.'],
+        'levels' => [
+            ['code' => 'A1', 'name' => 'Beginner', 'band' => 'Basic user', 'description' => 'Introduce yourself and use simple German expressions in familiar situations.'],
+            ['code' => 'A2', 'name' => 'Elementary', 'band' => 'Basic user', 'description' => 'Manage routine exchanges and talk about everyday topics in German.'],
+            ['code' => 'B1', 'name' => 'Intermediate', 'band' => 'Independent user', 'description' => 'Understand key points and communicate in common travel, study and work situations.'],
+            ['code' => 'B2', 'name' => 'Upper intermediate', 'band' => 'Independent user', 'description' => 'Discuss a wide range of topics with greater fluency and confidence.'],
+            ['code' => 'C1', 'name' => 'Advanced', 'band' => 'Proficient user', 'description' => 'Use German flexibly in academic, professional and social settings.'],
+            ['code' => 'C2', 'name' => 'Proficiency', 'band' => 'Proficient user', 'description' => 'Understand nuanced German and express ideas with precision.'],
+        ],
         'steps' => [
             ['title' => 'Choose your focus', 'body' => 'Set a goal for travel, study, work or personal learning.'],
             ['title' => 'Start at your level', 'body' => 'Build on what you know with a tutor and a clear lesson plan.'],
@@ -149,6 +161,14 @@ Route::view('/french', 'pages.language', [
             ['title' => 'Reading and writing', 'body' => 'Work with short texts, messages and practical writing tasks.'],
         ],
         'phrase' => ['text' => 'Bonjour !', 'pronunciation' => 'bohn-ZHOOR', 'translation' => 'Hello!', 'note' => 'A warm greeting you can use throughout the day.'],
+        'levels' => [
+            ['code' => 'A1', 'name' => 'Beginner', 'band' => 'Basic user', 'description' => 'Introduce yourself and use simple French expressions in familiar situations.'],
+            ['code' => 'A2', 'name' => 'Elementary', 'band' => 'Basic user', 'description' => 'Manage routine exchanges and talk about everyday topics in French.'],
+            ['code' => 'B1', 'name' => 'Intermediate', 'band' => 'Independent user', 'description' => 'Understand key points and communicate in common travel, study and work situations.'],
+            ['code' => 'B2', 'name' => 'Upper intermediate', 'band' => 'Independent user', 'description' => 'Discuss a wide range of topics with greater fluency and confidence.'],
+            ['code' => 'C1', 'name' => 'Advanced', 'band' => 'Proficient user', 'description' => 'Use French flexibly in academic, professional and social settings.'],
+            ['code' => 'C2', 'name' => 'Proficiency', 'band' => 'Proficient user', 'description' => 'Understand nuanced French and express ideas with precision.'],
+        ],
         'steps' => [
             ['title' => 'Tell us your goal', 'body' => 'Choose a focus such as travel, study, work or personal interest.'],
             ['title' => 'Build your foundation', 'body' => 'Learn core vocabulary and patterns with tutor guidance.'],

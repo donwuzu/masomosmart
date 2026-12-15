@@ -31,6 +31,18 @@
             </div>
         </section>
 
+        <section class="career-counselling-section container" aria-labelledby="career-counselling-title">
+            <article class="career-counselling-card">
+                <span class="career-counselling-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m14.8 9.2 5.5-5.5M17 3.7h3.3V7"/></svg></span>
+                <div class="career-counselling-copy">
+                    <span class="eyebrow">Planning for college</span>
+                    <h2 id="career-counselling-title">Career Counselling</h2>
+                    <p>Guidance for students preparing to join college: explore course options, connect interests with possible career paths, and plan next steps with confidence.</p>
+                </div>
+                <a class="button button-navy" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Ask about counselling <span aria-hidden="true">→</span></a>
+            </article>
+        </section>
+
         <section class="academic-section academic-languages container" aria-labelledby="languages-title">
             <div class="academic-section-heading"><div><span class="eyebrow">Language learning</span><h2 id="languages-title">Languages we teach</h2></div></div>
             <div class="subject-grid language-grid">
@@ -82,7 +94,7 @@
 
         <section class="academic-cta container">
             <div><span class="eyebrow eyebrow-light">Find the right support</span><h2>Let’s make learning feel possible.</h2><p>Tell us about your goals and we’ll help you find the right tutor.</p></div>
-            <a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a>
+            <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
         </section>
     </main>
 

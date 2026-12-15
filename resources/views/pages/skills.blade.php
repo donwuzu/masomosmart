@@ -15,7 +15,7 @@
                 <p>{{ $description }}</p>
                 <a class="button button-gold" href="#skills-programmes">Explore Programmes <span aria-hidden="true">→</span></a>
             </div>
-            <div class="skills-hero-image" role="img" aria-label="A young person building practical skills with an online lesson"></div>
+            <div class="skills-hero-image" role="img" aria-label="A mentor guiding a group through a strategic planning session"></div>
         </section>
 
         <section class="skills-programmes container" id="skills-programmes" aria-labelledby="programmes-title">
@@ -63,8 +63,23 @@
                 <div class="skills-audience-grid">
                     @foreach ($audiences as $audience)
                         <article class="skills-audience-card">
+                            <span class="skills-audience-icon" aria-hidden="true">
+                                @switch($audience['icon'])
+                                    @case('book')
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 17a2.5 2.5 0 0 1 2.5-2.5H20"/></svg>
+                                        @break
+                                    @case('spark')
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z"/><path d="m19 2 .7 2.3L22 5l-2.3.7L19 8l-.7-2.3L16 5l2.3-.7L19 2Z"/></svg>
+                                        @break
+                                    @case('graduate')
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"/></svg>
+                                        @break
+                                    @default
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-11 0v2h4v-2"/></svg>
+                                @endswitch
+                            </span>
                             <h3>{{ $audience['title'] }}</h3>
-                            <p>{{ $audience['age'] }}</p>
+                            <p>{{ $audience['detail'] }}</p>
                         </article>
                     @endforeach
                 </div>
@@ -126,6 +141,39 @@
                         <h3>{{ $benefit['title'] }}</h3>
                     </article>
                 @endforeach
+            </div>
+        </section>
+
+        <section class="professional-support-section" aria-labelledby="professional-support-title">
+            <div class="container">
+                <div class="professional-support-heading">
+                    <span class="eyebrow">Support for your next career move</span>
+                    <h2 id="professional-support-title">Career and Professional Support</h2>
+                    <p>Practical guidance for people choosing a direction, applying for opportunities or planning their next stage of growth.</p>
+                </div>
+                <div class="professional-support-grid">
+                    <article class="professional-support-card">
+                        <span class="professional-support-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M10.5 7v7m-3.5-3.5h7"/></svg></span>
+                        <h3>Career Pathways</h3>
+                        <ul><li>Career assessment tests</li><li>Industry research guidance</li><li>Future job market trends</li><li>Mentorship programs</li></ul>
+                    </article>
+                    <article class="professional-support-card">
+                        <span class="professional-support-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M8 12h7M8 16h5m2 4 4.5-4.5 2 2L17 22h-2v-2Z"/></svg></span>
+                        <h3>Application Support</h3>
+                        <ul><li>College application assistance</li><li>Resume and CV writing</li><li>Interview preparation</li><li>Portfolio development</li></ul>
+                    </article>
+                    <article class="professional-support-card">
+                        <span class="professional-support-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-11 0v2h4v-2M8 18h8m-3-3 3 3-3 3"/></svg></span>
+                        <h3>Job Transition</h3>
+                        <ul><li>Job search strategies</li><li>Networking techniques</li><li>Professional branding</li><li>Internship opportunities</li></ul>
+                    </article>
+                    <article class="professional-support-card">
+                        <span class="professional-support-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/><path d="m16 8 5-5m-4 0h4v4"/></svg></span>
+                        <h3>Success Planning</h3>
+                        <ul><li>Goal setting workshops</li><li>Long-term career planning</li><li>Skill gap analysis</li><li>Continuous learning strategies</li></ul>
+                    </article>
+                </div>
+                <a class="button button-navy professional-support-cta" href="{{ config('contact.email_url') }}">Discuss professional support <span aria-hidden="true">→</span></a>
             </div>
         </section>
 

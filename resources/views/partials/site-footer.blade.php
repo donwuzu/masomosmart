@@ -46,7 +46,7 @@
     </div>
 
     <div class="container footer-bottom">
-        <span>© {{ now()->year }} Masomo Smart Online School. All rights reserved.</span>
+        <span>© {{ now()->year }} Automation Eye Limited. All rights reserved.</span>
         <div>
             <a href="{{ Route::has('login') ? route('login') : '#' }}">Login</a>
             <a href="{{ route('home') }}#learning-options">Explore programmes</a>

@@ -13,7 +13,7 @@
                 <span class="eyebrow eyebrow-light">{{ $language['eyebrow'] }}</span>
                 <h1 id="swahili-title">Swahili,<br>For Beginners</h1>
                 <p>{{ $language['description'] }}</p>
-                <a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
             </div>
             <div class="swahili-hero-photo" role="img" aria-label="A Swahili tutor welcoming a learner"></div>
         </section>
@@ -100,24 +100,6 @@
             </article>
         </section>
 
-        <section class="swahili-stories container" aria-labelledby="swahili-stories-title">
-            <div class="section-heading swahili-section-heading">
-                <div><h2 id="swahili-stories-title">Real stories. Real progress.</h2><p>What our learners say.</p></div>
-            </div>
-            <div class="swahili-story-grid">
-                @foreach ($language['stories'] as $story)
-                    <article class="swahili-story-card">
-                        <span class="swahili-story-quote" aria-hidden="true">“</span>
-                        <blockquote>{{ $story['quote'] }}</blockquote>
-                        <div class="swahili-story-person">
-                            <img src="{{ $story['image'] }}" alt="" loading="lazy">
-                            <span><strong>{{ $story['name'] }}</strong><small>{{ $story['location'] }}</small></span>
-                        </div>
-                    </article>
-                @endforeach
-            </div>
-        </section>
-
         <section class="swahili-pricing-section" aria-labelledby="swahili-pricing-title">
             <div class="container">
                 <div class="section-heading swahili-section-heading">
@@ -159,7 +141,7 @@
         <!-- <section class="swahili-final-cta container" aria-labelledby="swahili-final-title">
             <div class="swahili-final-copy">
                 <h2 id="swahili-final-title">Ready to start speaking Swahili?</h2>
-                <a class="button button-gold" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
             </div>
         </section> -->
     </main>
