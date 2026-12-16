@@ -22,6 +22,9 @@ class PublicPagesTest extends TestCase
     {
         $this->get(route('home'))
             ->assertOk()
+            ->assertSee(asset('images/online-learning-hero.jpg'))
+            ->assertSee('alt="A learner taking an online lesson with a tutor on a video call"', false)
+            ->assertDontSee('photo-1509062522246-3755977927d7')
             ->assertSee(asset('images/courses/swahili.jpeg'))
             ->assertSee('alt="Learners learning Swahili online"', false)
             ->assertSee('Swipe to change')
@@ -49,7 +52,19 @@ class PublicPagesTest extends TestCase
             ->assertSee('United States')
             ->assertSee('My lesson with Masomo was incredible.')
             ->assertSee('sharonmburu')
-            ->assertSee('Great Swahili tutor, starts off with simple concepts');
+            ->assertSee('Great Swahili tutor, starts off with simple concepts')
+            ->assertSee('Peris and her team (the Masomo tutors) were great!')
+            ->assertSee('Shola')
+            ->assertSee('Masomo responded very fast to enquiries')
+            ->assertSee('ememdunn')
+            ->assertSee('small number of tutorials')
+            ->assertSee('doomadgee0')
+            ->assertSee('Many thanks 😊')
+            ->assertSee('teacher was really great with my high school student')
+            ->assertSee('jobvertise')
+            ->assertSee('Qatar')
+            ->assertSee('French lessons from Masomomo school')
+            ->assertSee('Kahin');
 
         $homeContent = $homeResponse->getContent();
         $storiesPosition = strpos($homeContent, 'Real stories. Real progress.');
@@ -129,9 +144,10 @@ class PublicPagesTest extends TestCase
             ->assertSee('learning experiences beyond physical school spaces')
             ->assertSee('active learning experiences')
             ->assertSee('About Us')
-            ->assertSee('private online school')
-            ->assertSee('after-school and holiday online tuition')
-            ->assertSee('one-to-one lessons with a teacher')
+            ->assertSee('Masomo Smart Online School is an online learning platform that provides quality tutoring, homeschooling support, language training and practical skills development.')
+            ->assertSee('We offer personalized learning programmes, after-school and holiday tuition, and flexible schedules designed to meet the unique needs of every learner.')
+            ->assertSee('We bring the classroom experience online through interactive live lessons, experienced and caring tutors, and engaging learning programmes.')
+            ->assertSee('Learners can choose personalized one-on-one sessions or live group classes, with flexible support packages to suit their goals, schedules and budgets.')
             ->assertSee('We offer')
             ->assertSee('Flexibility')
             ->assertSee('Lessons can also be completed offline')
@@ -142,8 +158,10 @@ class PublicPagesTest extends TestCase
             ->assertSee('transition into the job market')
             ->assertSee('Our story, in motion')
             ->assertSee('id="about-video-title"', false)
-            ->assertSee('title="About Masomo Smart Online School video"', false)
+            ->assertSee('<video controls preload="metadata" playsinline aria-label="About Masomo Smart Online School video">', false)
+            ->assertSee('<source src="'.asset('videos/about.mp4').'" type="video/mp4">', false)
             ->assertSee(asset('videos/about.mp4'))
+            ->assertDontSee('<video autoplay', false)
             ->assertDontSee('A personal start')
             ->assertSee('How to get started')
             ->assertSee('Meet Our Academic Tutors')
@@ -224,13 +242,22 @@ class PublicPagesTest extends TestCase
             ->assertSee(route('french'))
             ->assertSee(route('german'))
             ->assertSee('From struggling to confident.')
-            ->assertSee('Real support. Lasting results.');
+            ->assertSee('Real support. Lasting results.')
+            ->assertSee(asset('images/online-learning-hero.jpg'))
+            ->assertSee('alt="A learner taking an online lesson with a tutor on a video call"', false);
 
-        $this->get(route('skills'))
-            ->assertOk()
+        $skillsResponse = $this->get(route('skills'));
+
+        $skillsResponse->assertOk()
             ->assertSee('From struggling to confident.')
             ->assertSee('Real support. Lasting results.')
-            ->assertSee('photo-1509062522246-3755977927d7');
+            ->assertSee(asset('images/online-learning-hero.jpg'))
+            ->assertSee('alt="A learner taking an online lesson with a tutor on a video call"', false);
+
+        $this->assertStringNotContainsString(
+            'photo-1509062522246-3755977927d7',
+            file_get_contents(resource_path('css/app.css'))
+        );
     }
 
     public function test_olga_portrait_is_used_only_in_tutor_card_sections(): void

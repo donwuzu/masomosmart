@@ -11,8 +11,8 @@
         <section class="hero container" aria-labelledby="hero-title">
             <div class="hero-copy">
                 <span class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> Our purpose</span>
-                <h1 class="hero-title" id="hero-title">We exist to offer learning experiences beyond physical school spaces</h1>
-                <p class="hero-purpose">by providing learners with quality, accessible, flexible, and engaging learning opportunities that empower them to become lifelong learners.</p>
+                <h1 class="hero-title" id="hero-title">Learn Better from Anywhere</h1>
+                <p class="hero-purpose">We exist to offer learning experiences beyond physical school spaces by providing learners with quality, accessible, flexible, and engaging learning opportunities that empower them to become lifelong learners.</p>
                 <div class="hero-actions">
                     <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
                     <a class="button button-outline" href="#learning-options">Find Your Learning Option <span aria-hidden="true">↓</span></a>
@@ -27,7 +27,7 @@
                 </div>
             </div>
             <div class="hero-image hero-carousel" data-hero-carousel role="region" aria-roledescription="carousel" aria-label="Masomo Smart learning experiences. Swipe to change slides, or touch and hold to pause." aria-live="off">
-                <img class="hero-carousel-slide is-active" data-hero-slide src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1300&q=85" alt="Learners and a teacher working together in a classroom" fetchpriority="high">
+                <img class="hero-carousel-slide is-active" data-hero-slide src="{{ asset('images/online-learning-hero.jpg') }}" alt="A learner taking an online lesson with a tutor on a video call" fetchpriority="high">
                 <img class="hero-carousel-slide" data-hero-slide src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1300&q=85" alt="A learner studying independently at home" aria-hidden="true" loading="lazy">
                 <img class="hero-carousel-slide" data-hero-slide src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1300&q=85" alt="A learner using a computer for digital study" aria-hidden="true" loading="lazy">
                 <img class="hero-carousel-slide" data-hero-slide src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1300&q=85" alt="Learners collaborating and sharing ideas" aria-hidden="true" loading="lazy">
@@ -72,7 +72,7 @@
             </div>
             <div class="program-grid">
                 <a class="program-card card-blue" href="{{ route('academic-support') }}">
-                    <div class="program-photo photo-support" role="img" aria-label="A tutor helping a learner with schoolwork"></div>
+                    <img class="program-photo program-photo-image" src="{{ asset('images/skills/leadership.jpeg') }}" alt="Learners learning Swahili online">
                     <div class="program-content"><span class="program-icon" aria-hidden="true">01</span><h3>Academic Support</h3><p>Tutoring, exam preparation and help with schoolwork.</p><span class="text-link">Explore <span aria-hidden="true">→</span></span></div>
                 </a>
                 <a class="program-card card-mint" href="{{ route('homeschooling') }}">
@@ -88,7 +88,7 @@
                     <div class="program-content"><span class="program-icon" aria-hidden="true">04</span><h3>Learn Swahili</h3><p>Practise everyday conversation and connect with East Africa.</p><span class="text-link">Explore <span aria-hidden="true">→</span></span></div>
                 </a>
                 <a class="program-card card-blue" href="{{ route('german') }}">
-                    <div class="program-photo photo-german" role="img" aria-label="A learner taking an online lesson"></div>
+                    <img class="program-photo program-photo-image" src="{{ asset('images/skills/digital.jpeg') }}" alt="Learners learning German online">
                     <div class="program-content"><span class="program-icon" aria-hidden="true">05</span><h3>Learn German</h3><p>Build useful German for travel, work, study and daily life.</p><span class="text-link">Explore <span aria-hidden="true">→</span></span></div>
                 </a>
                 <a class="program-card card-mint" href="{{ route('french') }}">

@@ -84,7 +84,7 @@
                     @endforeach
                 </div>
             </div>
-            <img class="skills-audience-image" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85" alt="Children learning together in a classroom with their teacher" loading="lazy">
+            <img class="skills-audience-image" src="{{ asset('images/online-learning-hero.jpg') }}" alt="A learner taking an online lesson with a tutor on a video call" loading="lazy">
         </section>
 
         @include('partials.learner-progress')

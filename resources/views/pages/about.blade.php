@@ -33,8 +33,8 @@
             <div class="about-story-copy">
                 <span class="eyebrow">Learning without limits</span>
                 <h2 id="about-us-title">About Us</h2>
-                <p>Masomo Smart Online School is a private online school that provides online tutoring and homeschooling services. We offer after-school and holiday online tuition. Our flexible schedule, engaging curriculum and caring tutors are paired with an individualized learning plan to help your child succeed academically.</p>
-                <p>We have created a learning experience similar to a physical school, optimized for online learning. With multiple support packages, students can choose what works for them: one-to-one lessons with a teacher or live daily group sessions where they learn alongside their peers.</p>
+                <p>Masomo Smart Online School is an online learning platform that provides quality tutoring, homeschooling support, language training and practical skills development. We offer personalized learning programmes, after-school and holiday tuition, and flexible schedules designed to meet the unique needs of every learner.</p>
+                <p>We bring the classroom experience online through interactive live lessons, experienced and caring tutors, and engaging learning programmes. Learners can choose personalized one-on-one sessions or live group classes, with flexible support packages to suit their goals, schedules and budgets.</p>
             </div>
         </section>
 
@@ -118,7 +118,10 @@
                 <p>See how Masomo Smart Online School creates flexible learning experiences and supports learners beyond the classroom.</p>
             </div>
             <div class="about-video-player">
-                <iframe src="{{ asset('videos/about.mp4') }}" title="About Masomo Smart Online School video" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+                <video controls preload="metadata" playsinline aria-label="About Masomo Smart Online School video">
+                    <source src="{{ asset('videos/about.mp4') }}" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
             </div>
         </section>
     </main>

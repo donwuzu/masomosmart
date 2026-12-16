@@ -58,6 +58,10 @@
                     <span class="subject-icon icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
                     <h3>German</h3><p>Learn useful German for study, work and daily life.</p>
                 </a>
+                 <a class="subject-card language-card" >
+                    <span class="subject-icon icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
+                    <h3>English</h3><p>Build your grammar, vocabulary and communication skills.</p>
+                </a>
             </div>
         </section>
 
@@ -68,7 +72,7 @@
                 <div class="academic-section-heading"><div><span class="eyebrow">Flexible ways to learn</span><h2 id="learning-modes-title">Choose how you want to learn</h2></div></div>
                 <div class="learning-mode-grid">
                     <article class="learning-mode-card">
-                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=640&q=85" alt="A tutor working one to one with a learner">
+                        <img src="{{ asset('images/online-learning-hero.jpg') }}" alt="A learner taking an online lesson with a tutor on a video call">
                         <div class="learning-mode-copy"><h3>1:1 Tutoring</h3><ul><li>Personalised attention</li><li>Flexible schedule</li><li>Faster progress</li></ul><a class="text-link" href="{{ config('contact.whatsapp_url') }}" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">→</span></a></div>
                     </article>
                     <article class="learning-mode-card">

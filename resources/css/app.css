@@ -111,7 +111,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .hero-proof strong { color: #fff; font-size: 12px; }
 .proof-avatars { display: flex; padding-left: 3px; }
 .proof-avatars img { width: 29px; height: 29px; margin-left: -4px; border: 2px solid var(--masomo-navy); border-radius: 50%; object-fit: cover; }
-.hero-image { position: relative; min-height: 488px; overflow: hidden; background: #d5dce0 url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1300&q=85') center 38% / cover no-repeat; }
+.hero-image { position: relative; min-height: 488px; overflow: hidden; background: #d5dce0 url('/images/online-learning-hero.jpg') center 38% / cover no-repeat; }
 .hero-carousel { isolation: isolate; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
 .hero-carousel:active { cursor: grabbing; }
 .hero-carousel-slide { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; transform: scale(1.025); transition: opacity .65s ease, transform 6s ease; }
@@ -159,7 +159,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .card-blue { background: #f0f7fa; }.card-mint { background: #eff8f3; }.card-lilac { background: #f1f1fa; }.card-peach { background: #fcf3ed; }
 .program-photo { height: 160px; background-position: center; background-size: cover; }
 .program-photo-image { display: block; width: 100%; object-fit: cover; object-position: center; }
-.photo-support { background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85'); }
+.photo-support { background-image: url('/images/online-learning-hero.jpg'); }
 .photo-home { background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=85'); }
 .photo-skills { background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85'); }
 .program-content { position: relative; min-height: 191px; padding: 19px 18px 18px; }
@@ -206,7 +206,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .step p { margin: 0; color: #738594; font-size: 10px; line-height: 1.6; }
 
 .final-cta { position: relative; display: grid; grid-template-columns: 34% 1fr; min-height: 246px; margin-top: 64px; margin-bottom: 65px; overflow: hidden; border-radius: 20px; color: #fff; background: linear-gradient(105deg,#0d2e4d,#17496e); box-shadow: 0 18px 38px rgba(13,46,77,.17); }
-.cta-photo { background: #41627a url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85') center 40% / cover no-repeat; }
+.cta-photo { background: #41627a url('/images/online-learning-hero.jpg') center 40% / cover no-repeat; }
 .cta-copy { align-self: center; padding: 34px clamp(24px,5vw,60px); }
 .cta-copy h2 { max-width: 550px; margin: 9px 0 9px; color: #fff; font-size: clamp(26px,3.2vw,37px); font-weight: 750; letter-spacing: -.045em; line-height: 1.12; }
 .cta-copy p { margin: 0 0 19px; color: #d5e3ec; font-size: 13px; }
@@ -451,7 +451,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .public-hero-image--homeschooling { background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=85'); }
 .public-hero-image--skills { background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85'); }
 .public-hero-image--about { background-image: url('https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1000&q=85'); }
-.public-hero-image--tutors { background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85'); }
+.public-hero-image--tutors { background-image: url('/images/online-learning-hero.jpg'); }
 .public-details { padding-block: 68px 72px; }
 .public-feature-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
 .public-feature-card { min-height: 185px; padding: 21px 19px; border: 1px solid var(--masomo-line); border-radius: 15px; background: #fff; box-shadow: 0 8px 22px rgba(18,54,83,.045); }
@@ -469,7 +469,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .language-hero-copy > p:not(.language-level-note) { max-width: 530px; margin: 0 0 21px; color: #d8e4eb; font-size: 14px; line-height: 1.75; }
 .language-hero-photo { position: absolute; z-index: 0; inset: 0 0 0 auto; width: 60%; background-color: #aebfc5; background-position: center 40%; background-size: cover; }
 .language-page-swahili .language-hero-photo { background-image: url('https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1300&q=85'); }
-.language-page-german .language-hero-photo { background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1300&q=85'); }
+.language-page-german .language-hero-photo { background-image: url('/images/online-learning-hero.jpg'); }
 .language-page-french .language-hero-photo { background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1300&q=85'); }
 .language-level-note { margin: 16px 0 0; color: #d8e4eb; font-size: 11px; }
 .language-overview { display: grid; grid-template-columns: 1fr minmax(240px,.56fr); align-items: center; gap: 40px; padding-block: 55px; }
@@ -531,7 +531,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 }
 
 /* Navigation fit and language discovery cards */
-.photo-german { background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85'); }
+.photo-german { background-image: url('/images/online-learning-hero.jpg'); }
 .photo-french { background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85'); }
 .program-icon { color: #236488; font-size: 10px; font-weight: 800; }
 
@@ -966,12 +966,15 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .language-level-card p { margin: 0; color: #667b8b; font-size: 10px; line-height: 1.55; }
 
 .swahili-home-testimonials { padding-block: 48px 58px; border-top: 1px solid #e8eef1; background: #f4f8fa; }
-.swahili-home-testimonials .testimonial-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.swahili-home-testimonials .testimonial-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
 .swahili-home-testimonials .testimonial-card { min-height: 235px; }
 .swahili-home-testimonials .testimonial-card blockquote { max-width: none; }
+.swahili-home-testimonials .testimonial-card:last-child:nth-child(3n + 1) { grid-column: 2; }
 
 @media (max-width: 960px) {
     .about-offerings-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .swahili-home-testimonials .testimonial-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .swahili-home-testimonials .testimonial-card:last-child:nth-child(odd) { grid-column: 1 / -1; width: min(100%,620px); justify-self: center; }
 }
 
 @media (max-width: 640px) {
@@ -1003,7 +1006,7 @@ body.site-shell { margin: 0; background: #fff; color: var(--masomo-ink); font-fa
 .about-video-copy h2 { max-width: 390px; margin: 8px 0 12px; color: var(--masomo-navy); font-size: clamp(27px,3.2vw,38px); font-weight: 770; letter-spacing: -.045em; line-height: 1.12; }
 .about-video-copy p { max-width: 370px; margin: 0; color: #63798a; font-size: 13px; line-height: 1.7; }
 .about-video-player { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid rgba(255,255,255,.16); border-radius: 19px; background: #09243a; box-shadow: 0 18px 40px rgba(18,54,83,.18), 0 0 0 7px #f2f6f8; }
-.about-video-player iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; background: #09243a; }
+.about-video-player iframe, .about-video-player video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; background: #09243a; }
 .about-video-player:focus-within { outline: 3px solid #e6ad3a; outline-offset: 5px; }
 
 @media (max-width: 760px) {
