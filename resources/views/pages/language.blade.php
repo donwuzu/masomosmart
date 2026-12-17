@@ -13,7 +13,7 @@
                 <span class="eyebrow eyebrow-light">{{ $language['eyebrow'] }}</span>
                 <h1 id="language-title">{{ $language['title'] }}</h1>
                 <p>{{ $language['description'] }}</p>
-                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
                 <p class="language-level-note">Lessons shaped around your level, interests and goals.</p>
             </div>
             <div class="language-hero-photo" role="img" aria-label="A learner practising a new language online"></div>
@@ -105,7 +105,7 @@
                 <h2 id="language-cta-title">{{ $language['ctaTitle'] }}</h2>
                 <p>{{ $language['ctaDescription'] }}</p>
             </div>
-            <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
+            <a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
         </section>
     </main>
 

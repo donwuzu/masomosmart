@@ -182,7 +182,10 @@
             <div class="skills-cta-copy">
                 <h2 id="skills-cta-title">{{ $ctaTitle }}</h2>
                 <p>{{ $ctaDescription }}</p>
-                <a class="button button-gold" href="#skills-programmes">Explore All Skill Programmes <span aria-hidden="true">→</span></a>
+                <div class="skills-cta-actions">
+                    <a class="button button-gold" href="#skills-programmes">Explore All Skill Programmes <span aria-hidden="true">→</span></a>
+                    <a class="button button-outline" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog" aria-expanded="false">Book a Free Trial <span aria-hidden="true">→</span></a>
+                </div>
             </div>
         </section>
     </main>

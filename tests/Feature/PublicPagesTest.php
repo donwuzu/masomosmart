@@ -428,10 +428,17 @@ class PublicPagesTest extends TestCase
             $this->get(route($routeName))
                 ->assertOk()
                 ->assertSee('href="'.config('contact.trial_email_url').'"', false)
+                ->assertSee('data-contact-trigger="trial"', false)
                 ->assertSee('https://wa.me/254700232184')
                 ->assertSee('info@masomosmartonlineschool.com')
                 ->assertSee('+254 700 232 184')
                 ->assertDontSee('href="'.route('register').'"');
         }
+
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('Contact Us')
+            ->assertSee('data-contact-trigger="contact"', false)
+            ->assertSee('action="'.route('contact.submit').'"', false);
     }
 }

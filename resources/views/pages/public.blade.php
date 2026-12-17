@@ -13,7 +13,7 @@
                 <span class="eyebrow">{{ $eyebrow }}</span>
                 <h1 id="public-page-title">{{ $title }}</h1>
                 <p class="public-lead">{{ $description }}</p>
-                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
             </div>
             <div class="public-hero-image public-hero-image--{{ $imageClass }}" role="img" aria-label="Learners taking part in an online lesson"></div>
         </section>
