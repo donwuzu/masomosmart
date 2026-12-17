@@ -420,14 +420,14 @@ class PublicPagesTest extends TestCase
         }
     }
 
-    public function test_public_trial_ctas_use_email_and_enquiry_ctas_keep_whatsapp(): void
+    public function test_public_trial_ctas_use_contact_fallback_and_enquiry_ctas_keep_whatsapp(): void
     {
         $pages = ['home', 'academic-support', 'homeschooling', 'skills', 'swahili', 'german', 'french', 'about', 'tutors'];
 
         foreach ($pages as $routeName) {
             $this->get(route($routeName))
                 ->assertOk()
-                ->assertSee('href="'.config('contact.trial_email_url').'"', false)
+                ->assertSee('href="'.route('contact', ['type' => 'trial']).'"', false)
                 ->assertSee('data-contact-trigger="trial"', false)
                 ->assertSee('https://wa.me/254700232184')
                 ->assertSee('info@masomosmartonlineschool.com')
@@ -438,6 +438,7 @@ class PublicPagesTest extends TestCase
         $this->get(route('home'))
             ->assertOk()
             ->assertSee('Contact Us')
+            ->assertSee('href="'.route('contact').'" data-contact-trigger="contact"', false)
             ->assertSee('data-contact-trigger="contact"', false)
             ->assertSee('action="'.route('contact.submit').'"', false);
     }

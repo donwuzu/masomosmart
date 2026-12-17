@@ -184,7 +184,7 @@
                 <p>{{ $ctaDescription }}</p>
                 <div class="skills-cta-actions">
                     <a class="button button-gold" href="#skills-programmes">Explore All Skill Programmes <span aria-hidden="true">→</span></a>
-                    <a class="button button-outline" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog" aria-expanded="false">Book a Free Trial <span aria-hidden="true">→</span></a>
+                    <a class="button button-outline" href="{{ route('contact', ['type' => 'trial']) }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog" aria-expanded="false">Book a Free Trial <span aria-hidden="true">→</span></a>
                 </div>
             </div>
         </section>

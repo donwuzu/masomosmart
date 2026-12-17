@@ -3,6 +3,8 @@
 use App\Http\Controllers\ContactSubmissionController;
 use Illuminate\Support\Facades\Route;
 
+Route::view('/contact', 'pages.contact')->name('contact');
+
 Route::post('/contact', ContactSubmissionController::class)
     ->middleware('throttle:5,1')
     ->name('contact.submit');

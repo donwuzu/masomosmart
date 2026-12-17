@@ -13,7 +13,7 @@
                 <span class="eyebrow">About Masomo</span>
                 <h1 id="public-page-title">Better learning, built around people.</h1>
                 <p class="public-lead">Masomo Smart Online School helps learners find clear guidance, supportive tutors and learning that fits their goals.</p>
-                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ route('contact', ['type' => 'trial']) }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
             </div>
             <div class="public-hero-image public-hero-image--about" role="img" aria-label="Learners taking part in an online lesson"></div>
         </section>

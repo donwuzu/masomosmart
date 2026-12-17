@@ -45,7 +45,9 @@
         <a href="{{ config('contact.email_url') }}">Email: {{ config('contact.email') }}</a>
     </div>
 
-    @include('partials.contact-panel')
+    @unless (request()->routeIs('contact'))
+        @include('partials.contact-panel')
+    @endunless
 
     <div class="container footer-bottom">
         <span>© {{ now()->year }} Automation Eye Limited. All rights reserved.</span>

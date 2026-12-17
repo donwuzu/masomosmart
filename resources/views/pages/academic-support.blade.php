@@ -98,7 +98,7 @@
 
         <section class="academic-cta container">
             <div><span class="eyebrow eyebrow-light">Find the right support</span><h2>Let’s make learning feel possible.</h2><p>Tell us about your goals and we’ll help you find the right tutor.</p></div>
-            <a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
+            <a class="button button-gold" href="{{ route('contact', ['type' => 'trial']) }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
         </section>
     </main>
 

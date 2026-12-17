@@ -13,7 +13,7 @@
                 <span class="eyebrow eyebrow-light">{{ $language['eyebrow'] }}</span>
                 <h1 id="swahili-title">Swahili,<br>For Beginners</h1>
                 <p>{{ $language['description'] }}</p>
-                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ route('contact', ['type' => 'trial']) }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
             </div>
             <div class="swahili-hero-photo" role="img" aria-label="A Swahili tutor welcoming a learner"></div>
         </section>
@@ -118,7 +118,7 @@
                                     <li>{{ $feature }}</li>
                                 @endforeach
                             </ul>
-                            <a class="button {{ $plan['featured'] ? 'button-gold' : 'button-navy' }}" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book Free Trial</a>
+                            <a class="button {{ $plan['featured'] ? 'button-gold' : 'button-navy' }}" href="{{ route('contact', ['type' => 'trial']) }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book Free Trial</a>
                         </article>
                     @endforeach
                 </div>
@@ -141,7 +141,7 @@
         <!-- <section class="swahili-final-cta container" aria-labelledby="swahili-final-title">
             <div class="swahili-final-copy">
                 <h2 id="swahili-final-title">Ready to start speaking Swahili?</h2>
-                <a class="button button-gold" href="{{ config('contact.trial_email_url') }}">Book a Free Trial <span aria-hidden="true">→</span></a>
+                <a class="button button-gold" href="{{ route('contact', ['type' => 'trial']) }}">Book a Free Trial <span aria-hidden="true">→</span></a>
             </div>
         </section> -->
     </main>

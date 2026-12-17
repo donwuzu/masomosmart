@@ -14,7 +14,7 @@
                 <h1 class="hero-title" id="hero-title">Learn Better from Anywhere</h1>
                 <p class="hero-purpose">We exist to offer learning experiences beyond physical school spaces by providing learners with quality, accessible, flexible, and engaging learning opportunities that empower them to become lifelong learners.</p>
                 <div class="hero-actions">
-                    <a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
+                    <a class="button button-gold" href="{{ route('contact', ['type' => 'trial']) }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a>
                     <a class="button button-outline" href="#learning-options">Find Your Learning Option <span aria-hidden="true">↓</span></a>
                 </div>
                 <div class="hero-proof">
@@ -125,7 +125,7 @@
 
         <section class="container final-cta" id="trial">
             <div class="cta-photo" role="img" aria-label="A learner ready for an online lesson"></div>
-            <div class="cta-copy"><span class="eyebrow eyebrow-light">Your next chapter starts here</span><h2>Ready to start your learning journey?</h2><p>Choose a programme and make a plan for your first lesson.</p><a class="button button-gold" href="{{ config('contact.trial_email_url') }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a></div>
+            <div class="cta-copy"><span class="eyebrow eyebrow-light">Your next chapter starts here</span><h2>Ready to start your learning journey?</h2><p>Choose a programme and make a plan for your first lesson.</p><a class="button button-gold" href="{{ route('contact', ['type' => 'trial']) }}" data-contact-trigger="trial" aria-controls="contact-panel" aria-haspopup="dialog">Book a Free Trial <span aria-hidden="true">→</span></a></div>
             <span class="cta-spark" aria-hidden="true">✳</span>
         </section>
 

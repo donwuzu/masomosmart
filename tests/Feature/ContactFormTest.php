@@ -53,6 +53,22 @@ class ContactFormTest extends TestCase
         Mail::assertNothingOutgoing();
     }
 
+    public function test_contact_page_provides_a_working_fallback_for_the_contact_drawer(): void
+    {
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('href="'.route('contact').'" data-contact-trigger="contact"', false)
+            ->assertSee('href="'.route('contact', ['type' => 'trial']).'" data-contact-trigger="trial"', false);
+
+        $this->get(route('contact', ['type' => 'trial']))
+            ->assertOk()
+            ->assertSee('Request a Free Trial')
+            ->assertSee('name="email"', false)
+            ->assertSee('name="_contact_form"', false)
+            ->assertSee('value="free_trial"', false)
+            ->assertDontSee('id="contact-panel"', false);
+    }
+
     public function test_contact_panel_is_available_and_country_flags_are_shown_on_the_homepage(): void
     {
         $this->get(route('home'))

@@ -17,7 +17,7 @@
             <a class="nav-link {{ request()->routeIs('german') ? 'is-active' : '' }}" href="{{ route('german') }}" @if (request()->routeIs('german')) aria-current="page" @endif>German</a>
             <a class="nav-link {{ request()->routeIs('french') ? 'is-active' : '' }}" href="{{ route('french') }}" @if (request()->routeIs('french')) aria-current="page" @endif>French</a>
             <a class="nav-link {{ request()->routeIs('about') ? 'is-active' : '' }}" href="{{ route('about') }}" @if (request()->routeIs('about')) aria-current="page" @endif>About</a>
-            <a class="button button-small button-gold nav-cta" href="{{ config('contact.email_url') }}" data-contact-trigger="contact" aria-controls="contact-panel" aria-haspopup="dialog" aria-expanded="false">Contact Us <span aria-hidden="true">↗</span></a>
+            <a class="button button-small button-gold nav-cta" href="{{ route('contact') }}" data-contact-trigger="contact" aria-controls="contact-panel" aria-haspopup="dialog" aria-expanded="false">Contact Us <span aria-hidden="true">↗</span></a>
         </nav>
     </div>
 </header>
